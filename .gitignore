@@ -5,6 +5,7 @@ data/*
 # Saved models and experiment runs
 models/
 mlruns/
+mlflow.db
 
 # Python / Jupyter
 __pycache__/
